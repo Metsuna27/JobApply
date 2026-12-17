@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets et configuration
+.env
+.env.*
+!.env.example
+credentials.json
+secrets/
+
+# Données personnelles
+knowledge/
+*.pdf
+*.docx
+
+# Candidatures générées
+output/
+outputs/
+applications/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+# Backup files
+*.backup.yaml
+
+# Personal documents
+cv/
+sources/
+n8n_data/
+backups/
